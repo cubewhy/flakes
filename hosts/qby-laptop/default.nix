@@ -140,6 +140,7 @@
     alsa.support32Bit = true;
     pulse.enable = true;
   };
+  services.seatd.enable = true;
 
   # Enable touchpad support (enabled default in most desktopManager).
   # services.libinput.enable = true;
