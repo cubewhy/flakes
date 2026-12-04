@@ -128,6 +128,13 @@
     ];
   };
 
+  services.sunshine = {
+    enable = true;
+    autoStart = true;
+    capSysAdmin = true;
+    openFirewall = true;
+  };
+
   # Enable CUPS to print documents.
   services.printing.enable = true;
 
@@ -156,6 +163,7 @@
       "wireshark"
       "dialout"
       "libvirtd"
+      "uinput"
     ];
   };
 
