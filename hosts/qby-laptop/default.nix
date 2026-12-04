@@ -296,6 +296,7 @@
     # KWIN_DRM_DEVICES = "/dev/dri/card1:/dev/dri/card2";
     # KWIN_DISABLE_VULKAN = "1";
     KWIN_ALLOW_VULKAN_MGPU_COPIES = "1";
+    NIXOS_OZONE_WL = "1";
   };
 
   services.scx-loader = {
