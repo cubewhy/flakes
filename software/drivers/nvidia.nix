@@ -10,6 +10,7 @@
     modesetting.enable = true;
     powerManagement = {
       enable = true;
+      finegrained = true;
       kernelSuspendNotifier = true;
     };
   };
