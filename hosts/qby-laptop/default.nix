@@ -293,7 +293,7 @@
   };
 
   environment.sessionVariables = {
-    # KWIN_DRM_DEVICES = "/dev/dri/card1:/dev/dri/card2";
+    KWIN_DRM_DEVICES = "/dev/dri/card2:/dev/dri/card1";
     # KWIN_DISABLE_VULKAN = "1";
     KWIN_ALLOW_VULKAN_MGPU_COPIES = "1";
     NIXOS_OZONE_WL = "1";
