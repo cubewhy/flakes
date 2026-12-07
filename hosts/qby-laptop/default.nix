@@ -257,6 +257,7 @@
     gh
     file
     psmisc
+    android-tools
     iw
 
     nodejs_24
