@@ -264,6 +264,8 @@
     corepack
     tree-sitter
     gcc
+
+    (pkgs.writeShellScriptBin "enterfhs" (builtins.readFile ../../scripts/enterfhs.sh))
   ];
 
   programs.neovim = {
