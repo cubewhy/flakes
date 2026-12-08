@@ -196,6 +196,7 @@
   ];
 
   boot.kernel.sysctl."kernel.sysrq" = 1;
+  boot.kernel.sysctl."net.ipv4.tcp_fastopen" = 3;
 
   services.udev.extraRules = ''
     SUBSYSTEM=="hidraw", ATTRS{idVendor}=="342d", ATTRS{idProduct}=="e487", MODE="0666", TAG+="uaccess"
