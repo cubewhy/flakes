@@ -1,9 +1,4 @@
 { pkgs, ... }: {
-  # temporary fixes the backlight problem
-  powerManagement.resumeCommands = ''
-    ${pkgs.systemd}/bin/systemctl --machine=cubewhy@.host --user restart plasma-powerdevil.service
-  '';
-
   # Enable the KDE Plasma Desktop Environment.
   services.displayManager.plasma-login-manager.enable = true;
   services.desktopManager.plasma6.enable = true;
