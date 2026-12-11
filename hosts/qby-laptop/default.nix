@@ -23,7 +23,6 @@
     ../../software/wireshark.nix
     # ../../software/cachyos.nix
     ../../software/tailscale.nix
-    ../../software/vscode.nix
     # ../../software/proxy/mihomo
     ../../software/proxy/v2raya.nix
     ../../software/virt/kvm.nix
