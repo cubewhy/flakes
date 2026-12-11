@@ -45,6 +45,8 @@
     mutt-wizard
     urlscan
     neomutt
+    public-inbox
+    procmail
     isync
     msmtp
     pass
