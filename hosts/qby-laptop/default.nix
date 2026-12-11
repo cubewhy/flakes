@@ -4,6 +4,7 @@
 
 {
   pkgs,
+  config,
   lib,
   ...
 }:
@@ -270,7 +271,10 @@
 
   programs.neovim = {
     enable = true;
-    defaultEditor = true;
+  };
+
+  environment.variables = {
+    EDITOR = "${config.programs.neovim.finalPackage}/bin/nvim";
   };
 
   services.flatpak = {
