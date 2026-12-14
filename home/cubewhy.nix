@@ -38,7 +38,6 @@
     neovim
     wineWow64Packages.stable
     uv
-    tmux
 
     nerd-fonts.jetbrains-mono
 
@@ -57,6 +56,13 @@
     lynx
     libnotify
   ];
+
+  programs.tmux = {
+    enable = true;
+    prefix = "M-\\\\";
+    terminal = "tmux-256color";
+    mouse = true;
+  };
 
   xdg.configFile."mutt/wizard".source = "${pkgs.mutt-wizard}/share/mutt-wizard";
 
