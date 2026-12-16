@@ -21,8 +21,6 @@ in
     "lazygit/config.yml".text = ''
       git:
         overrideGpg: true
-        log:
-            order: default
         diffRenderers:
           - command: delta --dark --paging=never --line-numbers --features=colibri
             colorArg: always
