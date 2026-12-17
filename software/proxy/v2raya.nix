@@ -38,4 +38,21 @@
       ];
     };
   };
+
+  # Disable IPv6 resolving
+  # Please manual edit the DNS settings in v2raya
+  # Set foreign DNS to 127.0.0.1:5354
+  services.dnsmasq = {
+    enable = true;
+    resolveLocalQueries = false;
+    settings = {
+      listen-address = "127.0.0.1";
+      port = 5354;
+      bind-interfaces = true;
+      no-resolv = true;
+      server = [ "1.1.1.1" ];
+      filter-AAAA = true;
+      cache-size = 1000;
+    };
+  };
 }
