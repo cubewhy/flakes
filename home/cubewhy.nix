@@ -57,6 +57,21 @@
     libnotify
   ];
 
+  programs.aria2 = {
+    enable = true;
+    systemd.enable = true;
+    settings = {
+      dir = "/home/cubewhy/Downloads";
+      continue = true;
+      max-connection-per-server = 16;
+      split = 16;
+      min-split-size = "1M";
+      rpc-listen-all = false;
+      rpc-listen-port = 6800;
+      rpc-allow-origin-all = true;
+    };
+  };
+
   programs.tmux = {
     enable = true;
     prefix = "M-\\\\";
