@@ -21,6 +21,7 @@ in
   virtualisation.spiceUSBRedirection.enable = true;
 
   environment.systemPackages = with pkgs; [
+    quickemu
     dnsmasq
   ];
   networking.firewall.trustedInterfaces = [ "virbr0" ];
